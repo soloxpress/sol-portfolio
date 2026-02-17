@@ -1,0 +1,55 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import Section from "../../components/ui/Section.astro";
+import Card from "../../components/ui/Card.astro";
+import { caseStudies } from "../../data/case-studies";
+---
+
+<PageLayout title="Work" description="Case studies and project examples">
+  <Section class="pt-16 md:pt-24">
+    <div class="mb-12">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Work</h1>
+      <p class="text-xl text-[var(--color-text-secondary)] max-w-3xl">
+        I solve complex UX problems through clear content, conversational design, and responsible AI practices.
+        Each case study shows the problem, my approach, and measurable outcomes.
+      </p>
+    </div>
+
+    <div class="grid gap-8 md:grid-cols-2">
+      {caseStudies.map((study) => (
+        <Card href={`/work/${study.slug}`}>
+          <div class="flex flex-wrap gap-2 mb-4">
+            {study.tags.map((tag) => (
+              <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg-subtle)] border border-[var(--color-border)]">
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <h2 class="text-2xl font-semibold mb-2">{study.title}</h2>
+          <p class="text-sm text-[var(--color-text-secondary)] mb-4">
+            {study.role} · {study.timeline}
+          </p>
+          <p class="text-[var(--color-text-secondary)] mb-4">
+            {study.shortDescription}
+          </p>
+
+          {study.outcomes.metrics && (
+            <div class="flex flex-wrap gap-4 pt-4 border-t border-[var(--color-border)]">
+              {study.outcomes.metrics.map((metric) => (
+                <div>
+                  <div class="text-lg font-semibold text-[var(--color-accent)]">
+                    {metric.value}
+                  </div>
+                  <div class="text-xs text-[var(--color-text-secondary)]">
+                    {metric.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </Card>
+      ))}
+    </div>
+  </Section>
+</PageLayout>

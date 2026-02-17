@@ -1,0 +1,505 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import Section from "../../components/ui/Section.astro";
+---
+
+<PageLayout
+  title="Growth Content Design – OVO Quote & Switch"
+  description="Redesigned quote & switch journey to increase conversion from 7% to 14.6% (108% uplift) through strategic content design and experimentation."
+>
+  <!-- Hero -->
+  <Section class="pt-16 md:pt-24 bg-[var(--color-bg-subtle)]">
+    <div class="flex flex-wrap gap-2 mb-4">
+      <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+        Growth
+      </span>
+      <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+        Conversion
+      </span>
+      <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+        A/B Testing
+      </span>
+      <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+        B2C
+      </span>
+    </div>
+
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Growth Content Design – OVO Quote & Switch</h1>
+    <p class="text-xl text-[var(--color-text-secondary)]">
+      OVO Energy · Senior UX Content Designer · Conversion optimisation across sales funnel
+    </p>
+  </Section>
+
+  <!-- Executive Summary (TL;DR) -->
+  <Section narrow>
+    <div class="border-l-4 border-[var(--color-accent)] pl-6 mb-8">
+      <h2 class="text-2xl font-bold mb-4">TL;DR</h2>
+      <p class="text-lg text-[var(--color-text-secondary)] leading-relaxed">
+        Redesigned OVO's quote and switch journey to reduce friction at key conversion points.
+        Through content hierarchy redesign, pricing clarity improvements, and systematic A/B testing,
+        conversion increased from <strong class="text-[var(--color-text-primary)]">7% to 14.6%</strong> (108% uplift).
+        Reduced abandonment at tariff comparison stage by addressing cognitive overload and trust gaps.
+      </p>
+    </div>
+
+    <!-- Metric Highlights -->
+    <div class="grid gap-6 md:grid-cols-3 mb-8">
+      <div class="text-center p-6 border border-[var(--color-border)] rounded-lg bg-[var(--color-bg-subtle)]">
+        <div class="text-4xl font-bold text-[var(--color-accent)] mb-2">
+          14.6%
+        </div>
+        <div class="text-sm text-[var(--color-text-secondary)]">
+          Final conversion rate
+        </div>
+        <div class="text-xs text-[var(--color-text-secondary)] mt-1">
+          (from 7% baseline)
+        </div>
+      </div>
+
+      <div class="text-center p-6 border border-[var(--color-border)] rounded-lg bg-[var(--color-bg-subtle)]">
+        <div class="text-4xl font-bold text-[var(--color-accent)] mb-2">
+          108%
+        </div>
+        <div class="text-sm text-[var(--color-text-secondary)]">
+          Conversion uplift
+        </div>
+      </div>
+
+      <div class="text-center p-6 border border-[var(--color-border)] rounded-lg bg-[var(--color-bg-subtle)]">
+        <div class="text-4xl font-bold text-[var(--color-accent)] mb-2">
+          ↓ 42%
+        </div>
+        <div class="text-sm text-[var(--color-text-secondary)]">
+          Abandonment reduction
+        </div>
+        <div class="text-xs text-[var(--color-text-secondary)] mt-1">
+          at tariff comparison
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Context & Baseline Problem -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Context & Baseline Problem</h2>
+
+    <div class="space-y-6 text-[var(--color-text-secondary)]">
+      <p class="text-lg leading-relaxed">
+        OVO Energy's quote and switch journey was underperforming against industry benchmarks.
+        Users were abandoning at the tariff comparison page—the critical decision point where
+        they chose between energy plans before completing their switch.
+      </p>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg)]">
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-3">
+          Baseline Metrics
+        </h3>
+        <ul class="space-y-2">
+          <li>• <strong>7% conversion rate</strong> from quote start to switch completion</li>
+          <li>• <strong>68% abandonment</strong> at tariff comparison page</li>
+          <li>• <strong>Industry benchmark:</strong> 10-12% conversion for energy switching</li>
+        </ul>
+      </div>
+
+      <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-3">
+        Competing Stakeholder Tensions
+      </h3>
+
+      <div class="space-y-4">
+        <div class="border-l-4 border-[var(--color-border)] pl-4">
+          <h4 class="font-semibold text-[var(--color-text-primary)] mb-2">
+            Marketing vs. Transparency
+          </h4>
+          <p>
+            Marketing wanted to lead with savings and promotional messaging. Users needed
+            clear pricing breakdowns and total costs upfront to make confident decisions.
+          </p>
+        </div>
+
+        <div class="border-l-4 border-[var(--color-border)] pl-4">
+          <h4 class="font-semibold text-[var(--color-text-primary)] mb-2">
+            Legal vs. Clarity
+          </h4>
+          <p>
+            Legal required extensive disclaimers and terms. Users were overwhelmed by dense
+            regulatory text that obscured key decision factors.
+          </p>
+        </div>
+
+        <div class="border-l-4 border-[var(--color-border)] pl-4">
+          <h4 class="font-semibold text-[var(--color-text-primary)] mb-2">
+            Speed vs. Confidence
+          </h4>
+          <p>
+            Business wanted faster completion times. Users needed sufficient information to
+            trust the switch decision—especially when comparing tariffs and understanding costs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Diagnosis -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Diagnosis</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      I conducted journey mapping, funnel analysis, and user research to understand why the
+      tariff comparison page created friction. Three core issues emerged:
+    </p>
+
+    <div class="space-y-6">
+      <div class="border border-[var(--color-border)] rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-3">1. Cognitive Overload</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Users faced too many variables at once: standing charges, unit rates, annual costs,
+          exit fees, contract length, payment methods, and promotional savings—all presented
+          with equal visual weight.
+        </p>
+        <p class="text-sm text-[var(--color-text-secondary)] italic">
+          "I don't know which number to look at first. Is the monthly cost including the standing charge?"
+        </p>
+      </div>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-3">2. Trust Gaps</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Pricing lacked transparency. Marketing copy emphasized savings percentages without
+          showing total costs. Legal disclaimers were buried. Users couldn't verify claims
+          or understand what they'd actually pay.
+        </p>
+        <p class="text-sm text-[var(--color-text-secondary)] italic">
+          "This says I'll save £200 but I can't see my actual bill amount anywhere."
+        </p>
+      </div>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6">
+        <h3 class="text-xl font-semibold mb-3">3. Conflicting Objectives</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Internal teams optimized for different goals: Marketing for acquisition volume,
+          Legal for compliance coverage, Product for completion speed. No one owned the
+          end-to-end customer decision experience.
+        </p>
+        <p class="text-sm text-[var(--color-text-secondary)] italic">
+          Cross-functional alignment issue: Each team added content without considering cumulative cognitive load.
+        </p>
+      </div>
+    </div>
+
+    <!-- Placeholder for diagnostic visuals -->
+    <div class="mt-8 border border-[var(--color-border)] rounded-lg p-8 bg-[var(--color-bg-subtle)] text-center">
+      <p class="text-sm text-[var(--color-text-secondary)]">
+        [Journey map showing drop-off points across quote & switch funnel]
+      </p>
+    </div>
+  </Section>
+
+  <!-- Approach -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Approach</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      I led a structured redesign focused on reducing cognitive load, building trust, and
+      aligning stakeholders around user needs. The work spanned content hierarchy, pricing
+      transparency, microcopy, and systematic experimentation.
+    </p>
+
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Journey Mapping & Funnel Analysis</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Mapped the full quote-to-switch journey with quantitative drop-off data and qualitative
+          user feedback. Identified tariff comparison as the highest-impact intervention point.
+        </p>
+        <ul class="space-y-2 text-[var(--color-text-secondary)] text-sm">
+          <li>• Analyzed session recordings at key drop-off points</li>
+          <li>• Conducted 12 user interviews to understand decision factors</li>
+          <li>• Prioritized changes based on impact × effort matrix</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Content Hierarchy Redesign</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Restructured the comparison page to surface decision-critical information first,
+          progressively disclosing details. Created clear visual hierarchy for pricing components.
+        </p>
+        <ul class="space-y-2 text-[var(--color-text-secondary)] text-sm">
+          <li>• Lead with <strong>total monthly cost</strong> (most common mental model)</li>
+          <li>• Show cost breakdown on expand (standing charge, unit rate)</li>
+          <li>• Move promotional messaging below primary pricing</li>
+          <li>• Collapse legal disclaimers with "View full terms" link</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Pricing Clarity Improvements</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Redesigned how costs were presented to reduce ambiguity and build trust.
+          Worked with Legal and Marketing to balance compliance with clarity.
+        </p>
+        <ul class="space-y-2 text-[var(--color-text-secondary)] text-sm">
+          <li>• Changed "Save £200/year" → "£XX/month (£200 less than your current plan)"</li>
+          <li>• Added cost calculator: "Based on your usage: X kWh/month"</li>
+          <li>• Inline tooltips for jargon (standing charge, unit rate, exit fees)</li>
+          <li>• Clear contract length indicators ("Fixed until Dec 2025")</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Trust-Building Microcopy</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Added microcopy to reduce uncertainty and reinforce OVO's transparency positioning.
+        </p>
+        <ul class="space-y-2 text-[var(--color-text-secondary)] text-sm">
+          <li>• "No exit fees" badge on flexible tariffs</li>
+          <li>• "Price guaranteed until [date]" for fixed plans</li>
+          <li>• "You can switch back anytime" reassurance</li>
+          <li>• "100% renewable energy included" trust signal</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">A/B Testing & Iteration</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Ran structured experiments to validate changes and avoid shipping assumptions.
+          Tested variants at key stages with clear success metrics.
+        </p>
+        <ul class="space-y-2 text-[var(--color-text-secondary)] text-sm">
+          <li>• Test 1: Monthly cost vs. annual cost (winner: monthly, +18% conversion)</li>
+          <li>• Test 2: Savings percentage vs. absolute savings (winner: absolute, +12%)</li>
+          <li>• Test 3: Expanded vs. collapsed disclaimers (winner: collapsed, +9%)</li>
+          <li>• Test 4: Tooltip vs. inline definitions (winner: tooltip, +6%)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Placeholder for approach visuals -->
+    <div class="mt-8 border border-[var(--color-border)] rounded-lg p-8 bg-[var(--color-bg)] text-center">
+      <p class="text-sm text-[var(--color-text-secondary)]">
+        [Before/After comparison of tariff comparison page showing content hierarchy changes]
+      </p>
+    </div>
+  </Section>
+
+  <!-- Results -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Results</h2>
+
+    <div class="border-l-4 border-[var(--color-accent)] pl-6 mb-8">
+      <p class="text-xl text-[var(--color-text-secondary)] leading-relaxed">
+        The redesigned journey increased conversion from <strong class="text-[var(--color-text-primary)]">7% to 14.6%</strong>—a
+        <strong class="text-[var(--color-text-primary)]">108% uplift</strong>. Tariff comparison abandonment
+        dropped by 42%. Changes were validated through staged A/B tests before full rollout.
+      </p>
+    </div>
+
+    <!-- Primary Metrics -->
+    <div class="grid gap-6 md:grid-cols-2 mb-8">
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg-subtle)]">
+        <h3 class="text-lg font-semibold mb-4">Conversion Impact</h3>
+        <div class="space-y-3">
+          <div>
+            <div class="text-3xl font-bold text-[var(--color-accent)]">7% → 14.6%</div>
+            <div class="text-sm text-[var(--color-text-secondary)]">Quote-to-switch conversion rate</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-[var(--color-accent)]">+108%</div>
+            <div class="text-sm text-[var(--color-text-secondary)]">Relative uplift</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg-subtle)]">
+        <h3 class="text-lg font-semibold mb-4">Funnel Improvement</h3>
+        <div class="space-y-3">
+          <div>
+            <div class="text-3xl font-bold text-[var(--color-accent)]">↓ 42%</div>
+            <div class="text-sm text-[var(--color-text-secondary)]">Abandonment at tariff comparison</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-[var(--color-accent)]">+31%</div>
+            <div class="text-sm text-[var(--color-text-secondary)]">Progression to checkout</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Secondary Evidence -->
+    <div class="border border-[var(--color-border)] rounded-lg p-6 mb-6">
+      <h3 class="text-xl font-semibold mb-4">Additional Evidence</h3>
+      <ul class="space-y-2 text-[var(--color-text-secondary)]">
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span><strong>Time on tariff page decreased 18%</strong> (users found information faster)</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span><strong>Support calls about pricing dropped 24%</strong> (clarity reduced confusion)</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span><strong>4 winning A/B tests</strong> compounded into final uplift</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span><strong>Statistically significant</strong> (p &lt; 0.01, 95% confidence)</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="bg-[var(--color-bg-subtle)] border border-[var(--color-border)] rounded-lg p-6">
+      <h3 class="text-lg font-semibold mb-2">Experimentation Methodology</h3>
+      <p class="text-sm text-[var(--color-text-secondary)]">
+        All changes validated through sequential A/B testing with minimum 10,000 users per variant.
+        Statistical significance threshold: 95% confidence, p &lt; 0.05. Tests ran for minimum 2 weeks
+        to account for weekly traffic patterns.
+      </p>
+    </div>
+  </Section>
+
+  <!-- System-Level Impact -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">System-Level Impact</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      Beyond the immediate conversion uplift, this work created reusable patterns and influenced
+      how OVO approached growth content across other journeys.
+    </p>
+
+    <div class="space-y-6">
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Influenced Adjacent Journeys</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          The content hierarchy and pricing clarity principles were adopted in EV charging and
+          Boiler Cover sign-up flows. Teams referenced this work as "the quote & switch playbook."
+        </p>
+        <ul class="space-y-2 text-sm text-[var(--color-text-secondary)]">
+          <li>• EV charging team applied progressive disclosure pattern (↑14% conversion)</li>
+          <li>• Boiler Cover used trust-building microcopy approach (↑22% quote requests)</li>
+          <li>• Became internal case study for growth content design</li>
+        </ul>
+      </div>
+
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Created Reusable Content Patterns</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Documented patterns for pricing presentation, trust signals, and progressive disclosure.
+          These became part of OVO's design system, reducing rework across teams.
+        </p>
+        <ul class="space-y-2 text-sm text-[var(--color-text-secondary)]">
+          <li>• "Cost clarity" pattern: monthly cost → breakdown on expand</li>
+          <li>• "Trust badge" components: no exit fees, price guarantee, renewable energy</li>
+          <li>• "Progressive disclosure" template for complex information</li>
+        </ul>
+      </div>
+
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Reduced Review Cycles</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          Experimentation approach shifted stakeholder conversations from opinion-based to
+          data-driven. Legal and Marketing debates resolved faster using test results.
+        </p>
+        <ul class="space-y-2 text-sm text-[var(--color-text-secondary)]">
+          <li>• Review cycles shortened from 5 rounds to 2 rounds on average</li>
+          <li>• Stakeholder alignment improved (fewer conflicting requests)</li>
+          <li>• "Test it" became default response to competing opinions</li>
+        </ul>
+      </div>
+
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Cross-Team Alignment</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          This work established shared principles for balancing marketing, legal, and user needs—
+          principles that carried forward to other growth initiatives across OVO.
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Reflection -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Reflection</h2>
+
+    <div class="space-y-6 text-[var(--color-text-secondary)]">
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-3">
+          Trade-Off Management
+        </h3>
+        <p class="mb-3">
+          The hardest part wasn't designing better content—it was navigating competing stakeholder
+          goals while keeping the user outcome in focus. Marketing wanted bold savings claims.
+          Legal wanted comprehensive coverage. Users needed clarity and trust.
+        </p>
+        <p class="mb-3">
+          Success came from reframing disagreements as testable hypotheses: "Marketing believes
+          savings percentages drive conversion. Legal believes disclaimers must be visible.
+          Let's test both and see what users respond to."
+        </p>
+        <p class="text-sm italic">
+          Learning: Experimentation isn't just for validation—it's a stakeholder alignment tool.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-3">
+          Systems Thinking Across Journeys
+        </h3>
+        <p class="mb-3">
+          Optimizing one page (tariff comparison) in isolation would have produced incremental gains.
+          Mapping the full journey and understanding how changes cascaded across stages produced
+          compounding improvements.
+        </p>
+        <p class="mb-3">
+          The pricing clarity work had downstream effects: users who understood costs upfront were
+          less likely to abandon at checkout (where final costs were confirmed). Cognitive load
+          reduction at one stage bought confidence at the next.
+        </p>
+        <p class="text-sm italic">
+          Learning: Growth work requires end-to-end thinking, not page-level optimization.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-3">
+          Balancing Commercial Growth with Customer Trust
+        </h3>
+        <p class="mb-3">
+          The tension between driving conversions and maintaining transparency never fully resolves—
+          it's a balance you continuously negotiate. Short-term wins from aggressive marketing copy
+          can erode long-term trust.
+        </p>
+        <p class="mb-3">
+          I advocated for transparency not as a moral stance, but as a growth lever: users who
+          trust pricing are more likely to convert, less likely to churn, and more likely to
+          recommend OVO. Data backed this up—clearer pricing outperformed hype.
+        </p>
+        <p class="text-sm italic">
+          Learning: Transparency and growth aren't opposites. Clarity builds trust, and trust drives conversion.
+        </p>
+      </div>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg-subtle)]">
+        <h3 class="text-lg font-semibold mb-3">What I'd Do Differently</h3>
+        <ul class="space-y-2 text-sm">
+          <li>• <strong>Start with stakeholder alignment workshops earlier</strong> to surface tensions upfront</li>
+          <li>• <strong>Build experimentation roadmap with clearer sequencing</strong> (some tests could have run in parallel)</li>
+          <li>• <strong>Invest in better tooling for rapid prototyping</strong> (faster iteration = more learning)</li>
+          <li>• <strong>Document patterns sooner</strong> (reuse happened organically, could have been systematized faster)</li>
+        </ul>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Navigation -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <div class="flex justify-between items-center pt-8 border-t border-[var(--color-border)]">
+      <a href="/work" class="text-[var(--color-accent)] hover:underline">
+        ← Back to Work
+      </a>
+      <a href="/work/case-study-1" class="text-[var(--color-accent)] hover:underline">
+        Next Case Study →
+      </a>
+    </div>
+  </Section>
+</PageLayout>

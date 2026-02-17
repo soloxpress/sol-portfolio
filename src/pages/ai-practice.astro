@@ -1,0 +1,253 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Section from "../components/ui/Section.astro";
+---
+
+<PageLayout
+  title="AI Practice"
+  description="How I design, evaluate, and govern AI experiences responsibly"
+>
+  <!-- Hero -->
+  <Section class="pt-16 md:pt-24 bg-[var(--color-bg-subtle)]">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">AI Practice</h1>
+    <p class="text-xl text-[var(--color-text-secondary)] max-w-3xl">
+      My approach to designing AI experiences is grounded in evaluation, governance, and systems thinking—not hype.
+      Here's how I apply responsible AI principles at scale.
+    </p>
+  </Section>
+
+  <!-- Framework -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Framework</h2>
+
+    <div class="space-y-6 text-[var(--color-text-secondary)]">
+      <p class="text-lg leading-relaxed">
+        I treat AI as a design material with unique properties: it's probabilistic, context-dependent, and can fail
+        unpredictably. My framework centers on three principles:
+      </p>
+
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+            1. Responsible by design
+          </h3>
+          <p>
+            AI systems must be safe, transparent, and aligned with user needs. I design with harm mitigation,
+            bias awareness, and clear human oversight from day one.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+            2. Measurable quality
+          </h3>
+          <p>
+            "AI works" is not enough. I define clear quality thresholds (accuracy, tone, safety) and build evaluation
+            frameworks to measure them continuously.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+            3. Human-centered outcomes
+          </h3>
+          <p>
+            AI should augment human capability, not replace judgment. I focus on productivity gains, quality improvements,
+            and user trust—not automation for its own sake.
+          </p>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Evaluation -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Evaluation</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      Effective AI evaluation requires structured, repeatable methods. I use a combination of:
+    </p>
+
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Rubrics & Test Sets</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          I build test sets from real user queries (not synthetic data) and define rubrics covering accuracy, tone,
+          safety, and helpfulness. Each rubric maps to measurable thresholds (e.g., "4/5 on accuracy = production-ready").
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Red-Teaming & Edge Cases</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          I systematically test adversarial inputs, edge cases, and failure modes. This includes prompt injection attempts,
+          off-topic queries, and ambiguous requests to surface gaps in guardrails.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Human-in-the-Loop Review</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          Automated metrics catch regressions, but human review catches nuance. I establish review cadences with
+          cross-functional teams to evaluate quality holistically.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Continuous Monitoring</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          Post-launch, I track quality metrics over time, flag degradation, and iterate on test sets as user behavior evolves.
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Workflow Examples -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Workflow Examples</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      Here's how I apply these principles in practice:
+    </p>
+
+    <div class="space-y-6">
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Prompt Engineering + Guardrails</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          I design prompts with explicit constraints (scope, tone, format) and layer in guardrails to catch out-of-bounds
+          responses. Every prompt includes anti-hallucination instructions and clear fallback behavior.
+        </p>
+        <p class="text-sm text-[var(--color-text-secondary)]">
+          Example: "Only answer questions about [product]. If a question is out of scope, respond: 'I can only help with
+          [product] features.'"
+        </p>
+      </div>
+
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Review Loops & Iteration</h3>
+        <p class="text-[var(--color-text-secondary)] mb-3">
+          I establish weekly review cycles where the team evaluates edge cases, refines rubrics, and updates test sets.
+          This tight feedback loop ensures quality doesn't drift over time.
+        </p>
+      </div>
+
+      <div class="border-l-4 border-[var(--color-accent)] pl-6">
+        <h3 class="text-xl font-semibold mb-2">Cross-Functional Alignment</h3>
+        <p class="text-[var(--color-text-secondary)]">
+          I run workshops with eng, product, and data science to define quality thresholds collaboratively. This ensures
+          technical feasibility, business alignment, and user-centered outcomes from the start.
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Impact & Metrics -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Impact & Metrics</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      I measure AI impact across two dimensions: productivity and quality. Both matter.
+    </p>
+
+    <div class="grid gap-6 md:grid-cols-2 mb-8">
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg)]">
+        <h3 class="text-xl font-semibold mb-3">Productivity Gains</h3>
+        <ul class="space-y-2 text-sm text-[var(--color-text-secondary)]">
+          <li>• Time saved per task (e.g., ↓ 40% drafting time)</li>
+          <li>• Reduced support burden (e.g., ↓ 30% tickets)</li>
+          <li>• Faster iteration cycles (e.g., ↑ 2x review velocity)</li>
+        </ul>
+      </div>
+
+      <div class="border border-[var(--color-border)] rounded-lg p-6 bg-[var(--color-bg)]">
+        <h3 class="text-xl font-semibold mb-3">Quality Improvements</h3>
+        <ul class="space-y-2 text-sm text-[var(--color-text-secondary)]">
+          <li>• Hallucination rate reduction (e.g., ↓ 68%)</li>
+          <li>• User satisfaction scores (e.g., ↑ 24% CSAT)</li>
+          <li>• Compliance & safety adherence (100% pass rate)</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="text-[var(--color-text-secondary)] leading-relaxed">
+      I also track leading indicators: test coverage, rubric completeness, and cross-functional review participation.
+      These predict downstream quality and help catch issues early.
+    </p>
+  </Section>
+
+  <!-- Governance Considerations -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Governance Considerations</h2>
+
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      Responsible AI requires governance—not just at launch, but as an ongoing practice.
+    </p>
+
+    <div class="space-y-6 text-[var(--color-text-secondary)]">
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+          Transparency & Disclosure
+        </h3>
+        <p>
+          Users should know when they're interacting with AI. I design clear disclosure patterns (e.g., "AI-generated
+          response") and set expectations about limitations.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+          Bias Awareness & Mitigation
+        </h3>
+        <p>
+          I test for representational harm across user segments and flag biased outputs during evaluation. When bias is
+          detected, I work with cross-functional teams to refine training data, prompts, or post-processing logic.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+          Human Oversight & Control
+        </h3>
+        <p>
+          AI should augment, not replace, human decision-making. I design workflows with clear escalation paths
+          (e.g., "Flag for review") and ensure humans remain in control of high-stakes decisions.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+          Privacy & Data Handling
+        </h3>
+        <p>
+          I design with privacy by default: minimal data collection, clear retention policies, and no user tracking
+          beyond what's necessary for functionality. PII is handled with strict access controls.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold text-[var(--color-text-primary)] mb-2">
+          Continuous Accountability
+        </h3>
+        <p>
+          Governance isn't a one-time checklist. I establish ongoing review processes, incident response protocols,
+          and feedback loops to ensure AI systems remain aligned with user needs and ethical standards over time.
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <!-- CTA -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <div class="text-center">
+      <p class="text-lg text-[var(--color-text-secondary)] mb-6">
+        Want to see this approach in action? Check out my case studies.
+      </p>
+      <a
+        href="/work"
+        class="inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium bg-[var(--color-accent)] text-white hover:opacity-90 transition-opacity"
+      >
+        View Case Studies
+      </a>
+    </div>
+  </Section>
+</PageLayout>

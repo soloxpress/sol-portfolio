@@ -1,0 +1,171 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import Section from "../../components/ui/Section.astro";
+import { caseStudies } from "../../data/case-studies";
+
+const study = caseStudies.find(cs => cs.slug === "case-study-1")!;
+---
+
+<PageLayout title={study.title} description={study.shortDescription}>
+  <!-- Hero -->
+  <Section class="pt-16 md:pt-24 bg-[var(--color-bg-subtle)]">
+    <div class="flex flex-wrap gap-2 mb-4">
+      {study.tags.map((tag) => (
+        <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+          {tag}
+        </span>
+      ))}
+    </div>
+
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">{study.title}</h1>
+    <p class="text-xl text-[var(--color-text-secondary)]">
+      {study.company} · {study.role} · {study.timeline}
+    </p>
+  </Section>
+
+  <!-- Problem & Constraints -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Problem & Constraints</h2>
+    <p class="text-lg text-[var(--color-text-secondary)] mb-6 leading-relaxed">
+      {study.problem.description}
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">Constraints</h3>
+    <ul class="space-y-2 text-[var(--color-text-secondary)]">
+      {study.problem.constraints.map((constraint) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">•</span>
+          <span>{constraint}</span>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <!-- Role & Scope -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Role & Scope</h2>
+    <p class="text-lg mb-6">{study.roleScope.role}</p>
+
+    <h3 class="text-xl font-semibold mb-3">Responsibilities</h3>
+    <ul class="space-y-2 text-[var(--color-text-secondary)] mb-6">
+      {study.roleScope.responsibilities.map((resp) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span>{resp}</span>
+        </li>
+      ))}
+    </ul>
+
+    <p class="text-sm text-[var(--color-text-secondary)]">
+      <strong>Team:</strong> {study.roleScope.team}
+    </p>
+  </Section>
+
+  <!-- What I Did -->
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">What I Did</h2>
+
+    <h3 class="text-xl font-semibold mb-3">Key Decisions</h3>
+    <ul class="space-y-3 text-[var(--color-text-secondary)] mb-6">
+      {study.approach.keyDecisions.map((decision) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">→</span>
+          <span>{decision}</span>
+        </li>
+      ))}
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3">Process</h3>
+    <p class="text-[var(--color-text-secondary)] leading-relaxed">
+      {study.approach.process}
+    </p>
+  </Section>
+
+  <!-- Outcomes -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Outcomes</h2>
+
+    {study.outcomes.metrics && (
+      <div class="grid gap-6 md:grid-cols-3 mb-8">
+        {study.outcomes.metrics.map((metric) => (
+          <div class="text-center">
+            <div class="text-3xl font-bold text-[var(--color-accent)] mb-2">
+              {metric.value}
+            </div>
+            <div class="text-sm text-[var(--color-text-secondary)]">
+              {metric.label}
+            </div>
+          </div>
+        ))}
+      </div>
+    )}
+
+    <h3 class="text-xl font-semibold mb-3">Evidence of Impact</h3>
+    <ul class="space-y-2 text-[var(--color-text-secondary)]">
+      {study.outcomes.evidence.map((item) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">✓</span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <!-- Artifacts -->
+  {study.artifacts && study.artifacts.length > 0 && (
+    <Section narrow>
+      <h2 class="text-3xl font-bold mb-6">Artifacts</h2>
+      <div class="space-y-8">
+        {study.artifacts.map((artifact) => (
+          <div>
+            <div class="border border-[var(--color-border)] rounded-lg p-4 bg-[var(--color-bg-subtle)] mb-3">
+              <p class="text-sm text-[var(--color-text-secondary)]">
+                [{artifact.type}] {artifact.url}
+              </p>
+            </div>
+            <p class="text-sm text-[var(--color-text-secondary)]">
+              {artifact.caption}
+            </p>
+          </div>
+        ))}
+      </div>
+    </Section>
+  )}
+
+  <!-- Learnings -->
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Learnings</h2>
+
+    <h3 class="text-xl font-semibold mb-3">What Worked</h3>
+    <ul class="space-y-2 text-[var(--color-text-secondary)] mb-6">
+      {study.learnings.whatWorked.map((item) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-accent)] mt-1">+</span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3">What I'd Improve</h3>
+    <ul class="space-y-2 text-[var(--color-text-secondary)]">
+      {study.learnings.whatToImprove.map((item) => (
+        <li class="flex items-start gap-3">
+          <span class="text-[var(--color-text-secondary)] mt-1">△</span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <!-- Navigation -->
+  <Section narrow>
+    <div class="flex justify-between items-center pt-8 border-t border-[var(--color-border)]">
+      <a href="/work" class="text-[var(--color-accent)] hover:underline">
+        ← Back to Work
+      </a>
+      <a href="/work/ovo-quote-switch" class="text-[var(--color-accent)] hover:underline">
+        Next Case Study →
+      </a>
+    </div>
+  </Section>
+</PageLayout>

@@ -1,0 +1,135 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Section from "../components/ui/Section.astro";
+---
+
+<PageLayout title="About" description="Experience, capabilities, and approach">
+  <Section class="pt-16 md:pt-24" narrow>
+    <h1 class="text-4xl md:text-5xl font-bold mb-8">About</h1>
+
+    <div class="space-y-8 text-lg text-[var(--color-text-secondary)] leading-relaxed">
+      <p>
+        I'm Solomon Osadolo, a senior UX content and conversational designer with 10+ years of experience
+        designing clear, human experiences in complex domains.
+      </p>
+
+      <p>
+        I specialize in AI-enabled UX, conversational design, and content systems—focusing on evaluation,
+        governance, and responsible design practices. I've led AI evaluation frameworks, shipped voice and chat
+        experiences used by millions, and built content systems that scale across enterprise products.
+      </p>
+    </div>
+  </Section>
+
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Capabilities</h2>
+
+    <div class="grid gap-6 md:grid-cols-2">
+      <div>
+        <h3 class="text-xl font-semibold mb-3">UX Content & Systems</h3>
+        <ul class="space-y-2 text-[var(--color-text-secondary)]">
+          <li>• Content strategy & information architecture</li>
+          <li>• Microcopy & interaction patterns</li>
+          <li>• Design systems & content guidelines</li>
+          <li>• Localization & internationalization</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Conversational Design</h3>
+        <ul class="space-y-2 text-[var(--color-text-secondary)]">
+          <li>• Voice & chat interface design</li>
+          <li>• Dialogue flow & error handling</li>
+          <li>• Turn-taking & disambiguation</li>
+          <li>• Persona & tone development</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">AI & Evaluation</h3>
+        <ul class="space-y-2 text-[var(--color-text-secondary)]">
+          <li>• AI evaluation frameworks & rubrics</li>
+          <li>• Test set design & red-teaming</li>
+          <li>• Prompt engineering & guardrails</li>
+          <li>• Bias detection & mitigation</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Leadership & Collaboration</h3>
+        <ul class="space-y-2 text-[var(--color-text-secondary)]">
+          <li>• Cross-functional team leadership</li>
+          <li>• Stakeholder alignment & workshops</li>
+          <li>• Mentorship & design critiques</li>
+          <li>• Strategic planning & roadmapping</li>
+        </ul>
+      </div>
+    </div>
+  </Section>
+
+  <Section narrow>
+    <h2 class="text-3xl font-bold mb-6">Experience Highlights</h2>
+
+    <div class="space-y-6 text-[var(--color-text-secondary)]">
+      <div>
+        <p class="mb-3">
+          <strong class="text-[var(--color-text-primary)]">10+ years</strong> designing for B2B and consumer products
+          across fintech, enterprise SaaS, and AI-powered platforms
+        </p>
+      </div>
+
+      <div>
+        <p class="mb-3">
+          <strong class="text-[var(--color-text-primary)]">Led AI evaluation frameworks</strong> that reduced
+          hallucination rates by 60%+ and established governance processes for customer-facing AI assistants
+        </p>
+      </div>
+
+      <div>
+        <p class="mb-3">
+          <strong class="text-[var(--color-text-primary)]">Shipped voice, chat, and conversational experiences</strong>
+          used by millions, including onboarding flows, in-app assistants, and voice-activated features
+        </p>
+      </div>
+
+      <div>
+        <p class="mb-3">
+          <strong class="text-[var(--color-text-primary)]">Built content systems</strong> and design guidelines
+          adopted across multiple product teams, improving consistency and velocity
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">What Drives My Work</h2>
+
+    <div class="space-y-6 text-lg text-[var(--color-text-secondary)] leading-relaxed">
+      <p>
+        I'm driven by the challenge of making complex systems understandable. Whether it's designing conversational
+        flows for enterprise tools or evaluating AI outputs for safety and quality, I focus on clarity, responsibility,
+        and measurable outcomes.
+      </p>
+
+      <p>
+        I believe AI should augment human capability, not replace judgment—and that responsible AI requires
+        structured evaluation, governance, and cross-functional collaboration. I'm energized by work that pushes
+        the boundaries of what's possible while keeping users at the center.
+      </p>
+    </div>
+  </Section>
+
+  <Section narrow>
+    <div class="text-center">
+      <p class="text-lg text-[var(--color-text-secondary)] mb-6">
+        Want to work together?
+      </p>
+      <a
+        href="/contact"
+        class="inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium bg-[var(--color-accent)] text-white hover:opacity-90 transition-opacity"
+      >
+        Get in Touch
+      </a>
+    </div>
+  </Section>
+</PageLayout>

@@ -1,34 +1,98 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import PageLayout from "../layouts/PageLayout.astro";
+import Section from "../components/ui/Section.astro";
+import Card from "../components/ui/Card.astro";
+import { siteConfig } from "../data/site-config";
+import { featuredCaseStudies } from "../data/case-studies";
 ---
 
-<Layout>
-  <main class="min-h-screen px-6 py-24">
-    <section class="max-w-4xl mx-auto">
-      <h1 class="text-5xl font-bold tracking-tight text-gray-900">
-        Solomon Osadolo
+<PageLayout>
+  <!-- Hero -->
+  <Section class="pt-24 md:pt-32">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
+        {siteConfig.author}
       </h1>
-
-      <p class="mt-6 text-xl text-gray-600 max-w-2xl">
-        Senior UX Content Designer specialising in AI workflows, growth optimisation,
-        and systems thinking.
+      <p class="text-xl md:text-2xl text-[var(--color-text-secondary)] mb-8 leading-relaxed">
+        {siteConfig.description}
       </p>
 
-      <div class="mt-12 grid md:grid-cols-2 gap-8">
-        <div class="p-6 border border-gray-200 rounded-lg hover:shadow-lg transition">
-          <h3 class="text-lg font-semibold">AI in UX</h3>
-          <p class="mt-2 text-gray-600">
-            Designing responsible AI-assisted workflows that scale clarity across teams.
-          </p>
-        </div>
+      <ul class="space-y-3 text-[var(--color-text-secondary)]">
+        {siteConfig.credibilityBullets.map((bullet) => (
+          <li class="flex items-start gap-3">
+            <span class="text-[var(--color-accent)] mt-1">✓</span>
+            <span>{bullet}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </Section>
 
-        <div class="p-6 border border-gray-200 rounded-lg hover:shadow-lg transition">
-          <h3 class="text-lg font-semibold">Growth & Optimisation</h3>
-          <p class="mt-2 text-gray-600">
-            Driving measurable improvements across conversion and retention journeys.
+  <!-- Proof Cards -->
+  <Section>
+    <div class="grid gap-6 md:grid-cols-3">
+      <Card href="/work">
+        <h3 class="text-xl font-semibold mb-2">Work</h3>
+        <p class="text-[var(--color-text-secondary)] text-sm">
+          Case studies showing how I solve complex UX problems in AI, conversational, and content design.
+        </p>
+      </Card>
+
+      <Card href="/ai-practice">
+        <h3 class="text-xl font-semibold mb-2">AI Practice</h3>
+        <p class="text-[var(--color-text-secondary)] text-sm">
+          My framework for designing, evaluating, and governing AI experiences responsibly.
+        </p>
+      </Card>
+
+      <Card href="/about">
+        <h3 class="text-xl font-semibold mb-2">About</h3>
+        <p class="text-[var(--color-text-secondary)] text-sm">
+          Experience, capabilities, and what drives my approach to UX content and conversational design.
+        </p>
+      </Card>
+    </div>
+  </Section>
+
+  <!-- Featured Case Studies -->
+  <Section class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-8">Featured Work</h2>
+
+    <div class="grid gap-8 md:grid-cols-2">
+      {featuredCaseStudies.map((study) => (
+        <Card href={`/work/${study.slug}`}>
+          <div class="flex flex-wrap gap-2 mb-4">
+            {study.tags.map((tag) => (
+              <span class="text-xs px-2 py-1 rounded bg-[var(--color-bg)] border border-[var(--color-border)]">
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <h3 class="text-2xl font-semibold mb-2">{study.title}</h3>
+          <p class="text-sm text-[var(--color-text-secondary)] mb-4">
+            {study.role} · {study.timeline}
           </p>
-        </div>
-      </div>
-    </section>
-  </main>
-</Layout>
+          <p class="text-[var(--color-text-secondary)] mb-4">
+            {study.shortDescription}
+          </p>
+
+          {study.outcomes.metrics && (
+            <div class="flex flex-wrap gap-4 pt-4 border-t border-[var(--color-border)]">
+              {study.outcomes.metrics.map((metric) => (
+                <div>
+                  <div class="text-lg font-semibold text-[var(--color-accent)]">
+                    {metric.value}
+                  </div>
+                  <div class="text-xs text-[var(--color-text-secondary)]">
+                    {metric.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </Card>
+      ))}
+    </div>
+  </Section>
+</PageLayout>

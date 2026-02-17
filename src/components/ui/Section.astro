@@ -1,0 +1,15 @@
+---
+interface Props {
+  class?: string;
+  narrow?: boolean;
+}
+
+const { class: className, narrow = false } = Astro.props;
+const maxWidth = narrow ? "max-w-3xl" : "max-w-5xl";
+---
+
+<section class={`py-16 md:py-24 ${className || ""}`}>
+  <div class={`mx-auto px-6 md:px-8 ${maxWidth}`}>
+    <slot />
+  </div>
+</section>

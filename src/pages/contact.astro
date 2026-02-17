@@ -1,0 +1,68 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Section from "../components/ui/Section.astro";
+import { siteConfig } from "../data/site-config";
+---
+
+<PageLayout title="Contact" description="Get in touch">
+  <Section class="pt-16 md:pt-24" narrow>
+    <h1 class="text-4xl md:text-5xl font-bold mb-8">Contact</h1>
+
+    <div class="space-y-8 text-lg text-[var(--color-text-secondary)] leading-relaxed mb-12">
+      <p>
+        I'm currently open to Senior/Staff IC roles in UX Content Design, Conversational Design, and AI-enabled UX.
+        I'm particularly interested in opportunities where I can apply responsible AI practices, build evaluation
+        frameworks, and collaborate with cross-functional teams on complex design challenges.
+      </p>
+
+      <p>
+        Feel free to reach out via email or connect with me on LinkedIn.
+      </p>
+    </div>
+
+    <div class="space-y-4">
+      <div class="flex items-center gap-3">
+        <span class="text-[var(--color-text-secondary)]">Email:</span>
+        <a
+          href={`mailto:${siteConfig.social.email}`}
+          class="text-[var(--color-accent)] hover:underline"
+        >
+          {siteConfig.social.email}
+        </a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span class="text-[var(--color-text-secondary)]">LinkedIn:</span>
+        <a
+          href={siteConfig.social.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-accent)] hover:underline"
+        >
+          {siteConfig.social.linkedin}
+        </a>
+      </div>
+
+      {siteConfig.social.github && (
+        <div class="flex items-center gap-3">
+          <span class="text-[var(--color-text-secondary)]">GitHub:</span>
+          <a
+            href={siteConfig.social.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[var(--color-accent)] hover:underline"
+          >
+            {siteConfig.social.github}
+          </a>
+        </div>
+      )}
+    </div>
+  </Section>
+
+  <Section narrow class="bg-[var(--color-bg-subtle)]">
+    <h2 class="text-3xl font-bold mb-6">Availability</h2>
+    <p class="text-lg text-[var(--color-text-secondary)]">
+      Currently available for full-time opportunities. Open to contract/consulting work for the right project.
+    </p>
+  </Section>
+</PageLayout>
