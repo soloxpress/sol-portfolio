@@ -1,43 +1,102 @@
-# Astro Starter Kit: Minimal
+# Solomon Osadolo — Portfolio (Astro)
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Senior UX Content & AI-focused design portfolio built with Astro + Tailwind.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+This repository represents a production-grade, content-driven portfolio designed to signal Senior → Staff-level individual contributor maturity across:
 
-## 🚀 Project Structure
+- Growth optimisation
+- AI systems thinking
+- Evaluation & governance
+- Structured content architecture
+- Scalable UX content design
 
-Inside of your Astro project, you'll see the following folders and files:
+---
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Why This Portfolio Exists
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Most portfolios show screens.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+This one demonstrates:
 
-Any static assets, like images, can be placed in the `public/` directory.
+- Decision quality
+- Trade-off management
+- System-level thinking
+- Measurable impact
+- AI maturity beyond surface-level prompt usage
 
-## 🧞 Commands
+It is intentionally:
 
-All commands are run from the root of the project, from a terminal:
+- Lean
+- Structured
+- Version-controlled
+- Chatbot-ready (Phase 2 architecture scaffolded)
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+---
 
-## 👀 Want to learn more?
+## Core Architecture
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Built with:
+
+- Astro (static-first architecture)
+- Tailwind CSS (utility-first styling)
+- Structured data layer (`src/data`)
+- Knowledge base layer (`src/knowledge`)
+- API scaffold for portfolio chatbot (`/api/chat`)
+
+The architecture separates:
+
+- Presentation (pages)
+- Case metadata (data layer)
+- Retrieval-ready structured knowledge
+- Chat endpoint (LLM integration-ready)
+
+This enables:
+
+- Content reuse
+- Clean routing
+- Future retrieval-augmented chatbot integration
+- Strong separation of concerns
+
+---
+
+## Case Studies
+
+### 1. OVO — Quote & Switch (Growth Optimisation)
+
+- Conversion increased from **7% → 14.6%** (+108%)
+- Reduced abandonment at tariff comparison stage
+- Balanced Marketing vs Transparency
+- Balanced Legal vs Clarity
+- Influenced adjacent revenue journeys
+- Established reusable content patterns
+
+### 2. AI Evaluation Framework (Enterprise)
+
+- Built evaluation rubric for LLM outputs
+- Reduced hallucination rate
+- Improved review cycle efficiency
+- Introduced governance standards
+
+---
+
+## AI Maturity Signals
+
+This project intentionally includes:
+
+- Structured knowledge representation
+- Anti-hallucination guardrails (design-level)
+- Evaluation-first thinking
+- Typed data models
+- Separation between UI and knowledge layer
+
+The chatbot scaffold is not decorative.
+It is architected for future retrieval-based integration.
+
+---
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
